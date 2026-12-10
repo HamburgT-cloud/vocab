@@ -1,0 +1,10 @@
+{
+  "name": "フランス語トレーナー",
+  "short_name": "仏単語",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f5",
+  "theme_color": "#6a3fc8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
