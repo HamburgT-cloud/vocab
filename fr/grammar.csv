@@ -1,0 +1,381 @@
+﻿word,pos,meaning
+Je suis étudiant.,1-01,私は学生です。
+Tu es fatigué ?,1-01,疲れてる？
+Elle est professeur.,1-01,彼女は先生です。
+Nous sommes à la maison.,1-01,私たちは家にいます。
+Vous êtes français ?,1-01,あなたはフランス人ですか？
+Ils sont très gentils.,1-01,彼らはとても親切です。
+C'est mon ami.,1-01,こちらは私の友達です。
+J'ai un frère.,1-02,私には兄弟が一人います。
+Tu as faim ?,1-02,お腹すいた？
+J'ai vingt ans.,1-02,私は20歳です。
+Il a froid.,1-02,彼は寒がっている。
+Nous avons le temps.,1-02,私たちには時間があります。
+Vous avez une voiture ?,1-02,車をお持ちですか？
+J'ai mal à la tête.,1-02,頭が痛いです。
+Elles ont soif.,1-02,彼女たちはのどが渇いている。
+un livre et une table,1-03,1冊の本と1つのテーブル
+J'aime le café.,1-03,私はコーヒーが好きです。
+La gare est loin ?,1-03,駅は遠いですか？
+J'ai des amis à Paris.,1-03,パリに友達がいます。
+Le train arrive.,1-03,電車が来ます。
+C'est une bonne idée.,1-03,それはいい考えだ。
+Les chats dorment.,1-03,猫たちは眠っている。
+Je bois du café.,1-04,私はコーヒーを飲みます。
+Tu veux de l'eau ?,1-04,水いる？
+Il mange de la viande.,1-04,彼は肉を食べる。
+Je prends du pain.,1-04,パンをもらいます。
+Elle a de la chance.,1-04,彼女は運がいい。
+Je ne bois pas de vin.,1-04,私はワインを飲みません。
+On achète du fromage ?,1-04,チーズを買おうか？
+une voiture rouge,1-05,赤い車
+un petit chien,1-05,小さな犬
+une grande maison,1-05,大きな家
+Elle est contente.,1-05,彼女は満足している。
+des chaussures noires,1-05,黒い靴
+un bon restaurant,1-05,おいしいレストラン
+une belle journée,1-05,すばらしい一日
+un vieil ami,1-05,古くからの友人
+Je parle un peu français.,1-06,私はフランス語を少し話します。
+Tu habites où ?,1-06,どこに住んでるの？
+Il travaille à Lyon.,1-06,彼はリヨンで働いている。
+Nous regardons la télé.,1-06,私たちはテレビを見ています。
+Vous aimez la musique ?,1-06,音楽はお好きですか？
+Elles chantent bien.,1-06,彼女たちは歌が上手だ。
+J'écoute la radio.,1-06,私はラジオを聞きます。
+On mange ensemble ?,1-06,一緒に食べようか？
+Je ne sais pas.,1-07,知りません。
+Ce n'est pas grave.,1-07,大したことないよ。
+Il ne parle pas anglais.,1-07,彼は英語を話さない。
+Je n'aime pas ça.,1-07,それは好きじゃない。
+Nous ne sommes pas pressés.,1-07,私たちは急いでいません。
+Elle n'a pas de voiture.,1-07,彼女は車を持っていない。
+Je ne comprends pas.,1-07,理解できません。
+Tu viens ?,1-08,来る？
+Est-ce que tu es libre ce soir ?,1-08,今晩ひま？
+Est-ce qu'il y a une pharmacie près d'ici ?,1-08,この近くに薬局はありますか？
+Parlez-vous anglais ?,1-08,英語を話されますか？
+Vous avez des questions ?,1-08,質問はありますか？
+Est-ce que c'est loin ?,1-08,そこは遠いですか？
+Aimes-tu le sport ?,1-08,スポーツは好き？
+Qui est-ce ?,1-09,この人は誰？
+Qu'est-ce que c'est ?,1-09,これは何ですか？
+Où sont les toilettes ?,1-09,トイレはどこですか？
+Quand est-ce que tu pars ?,1-09,いつ出発するの？
+Pourquoi tu ris ?,1-09,なぜ笑ってるの？
+Comment tu t'appelles ?,1-09,名前は何ていうの？
+C'est combien ?,1-09,いくらですか？
+Quelle heure est-il ?,1-09,何時ですか？
+Tu fais quoi ce soir ?,1-09,今晩何するの？
+mon père et ma mère,1-10,私の父と母
+C'est ton sac ?,1-10,これは君のかばん？
+Voici mes enfants.,1-10,こちらが私の子どもたちです。
+Il cherche sa clé.,1-10,彼は自分の鍵を探している。
+notre maison,1-10,私たちの家
+"Votre nom, s'il vous plaît.",1-10,お名前をお願いします。
+leurs amis,1-10,彼らの友人たち
+C'est à moi.,1-10,それは私のものです。
+ce matin,1-11,今朝
+cette semaine,1-11,今週
+Ces fleurs sont belles.,1-11,これらの花はきれいだ。
+cet hôtel,1-11,このホテル
+"Moi, je préfère le thé.",1-11,私は紅茶のほうがいい。
+Et toi ?,1-11,君は？
+Tu viens avec moi ?,1-11,私と一緒に来る？
+C'est pour lui.,1-11,それは彼へのものです。
+Je vais à la gare.,1-12,私は駅に行きます。
+Comment ça va ?,1-12,調子はどう？
+Je viens du Japon.,1-12,私は日本出身です。
+Je fais les courses.,1-12,買い物をします。
+Je prends le bus.,1-12,バスに乗ります。
+On prend un café ?,1-12,コーヒーでも飲もうか？
+Ils vont au cinéma.,1-12,彼らは映画を見に行く。
+Attends !,1-13,待って！
+Écoute-moi.,1-13,私の言うことを聞いて。
+"Entrez, s'il vous plaît.",1-13,どうぞお入りください。
+Allons-y !,1-13,さあ行こう！
+Ne touche pas !,1-13,触らないで！
+Ne parlez pas si vite.,1-13,そんなに速く話さないでください。
+Faites attention !,1-13,気をつけて！
+Regardez !,1-13,見てください！
+Quelle belle vue !,1-14,なんてきれいな眺めだ！
+Quel dommage !,1-14,なんて残念！
+Quelle chance !,1-14,なんて運がいいんだ！
+Comme c'est beau !,1-14,なんて美しいんだ！
+Comme il fait chaud !,1-14,なんて暑いんだ！
+Qu'elle est gentille !,1-14,彼女はなんて親切なんだ！
+Quelle surprise !,1-14,びっくりした！
+Je peux entrer ?,1-15,入ってもいいですか？
+Tu peux m'aider ?,1-15,手伝ってくれる？
+Je veux partir.,1-15,出発したい。
+Il veut un café.,1-15,彼はコーヒーが欲しい。
+Tu sais nager ?,1-15,泳げる？
+Je ne peux pas venir demain.,1-15,明日は来られません。
+Elle sait parler chinois.,1-15,彼女は中国語が話せる。
+On peut payer par carte ?,1-15,カードで払えますか？
+Il y a un problème.,1-16,問題がある。
+Il n'y a pas de place.,1-16,空いている席がない。
+Il y a beaucoup de monde.,1-16,人がたくさんいる。
+Qu'est-ce qu'il y a ?,1-16,どうしたの？
+Il fait froid aujourd'hui.,1-16,今日は寒い。
+Il pleut.,1-16,雨が降っている。
+Il est trois heures.,1-16,3時です。
+Il y a une banque près d'ici ?,1-16,この近くに銀行はある？
+Je vais au café.,1-17,カフェに行きます。
+Il est au Japon.,1-17,彼は日本にいる。
+J'habite en France.,1-17,私はフランスに住んでいます。
+Je vais à Paris.,1-17,パリに行きます。
+Elle parle aux enfants.,1-17,彼女は子どもたちに話しかける。
+le livre du professeur,1-17,先生の本
+Je reviens des États-Unis.,1-17,アメリカから戻ります。
+à côté de la gare,1-17,駅の隣に
+Je suis en train de manger.,1-18,今、食べているところです。
+Il est en train de travailler.,1-18,彼は仕事中だ。
+On est en train de partir.,1-18,ちょうど出るところだよ。
+Qu'est-ce que tu es en train de faire ?,1-18,今何をしているところ？
+Elle est en train de dormir.,1-18,彼女は寝ているところだ。
+Je mange.,1-18,食べています。
+J'ai mangé.,1-19,食べました。
+Tu as bien dormi ?,1-19,よく眠れた？
+Il a fini son travail.,1-19,彼は仕事を終えた。
+Nous avons vu un film.,1-19,私たちは映画を見た。
+J'ai pris le métro.,1-19,地下鉄に乗りました。
+Vous avez fait vos devoirs ?,1-19,宿題はしましたか？
+Je n'ai pas compris.,1-19,わかりませんでした。
+Qu'est-ce que tu as dit ?,1-19,何て言ったの？
+Je suis allé à Paris.,1-20,パリに行きました。
+Elle est arrivée hier.,1-20,彼女は昨日到着した。
+Nous sommes partis tôt.,1-20,私たちは早く出発した。
+Il est né en 2000.,1-20,彼は2000年に生まれた。
+Tu es rentré quand ?,1-20,いつ帰ってきたの？
+Ils sont restés à la maison.,1-20,彼らは家にいた。
+Elle est tombée.,1-20,彼女は転んだ。
+C'était bien.,1-21,楽しかった。
+C'était très bon.,1-21,とてもおいしかった。
+J'étais malade.,1-21,私は病気だった。
+Il y avait beaucoup de monde.,1-21,人がたくさんいた。
+Il faisait beau.,1-21,いい天気だった。
+J'avais faim.,1-21,お腹がすいていた。
+Tu étais où ?,1-21,どこにいたの？
+Je vais partir.,2-01,もう出かけます。
+Il va pleuvoir.,2-01,雨が降りそうだ。
+On va voir.,2-01,見てみよう。
+Qu'est-ce que tu vas faire ce week-end ?,2-01,今週末は何をするの？
+Nous allons déménager.,2-01,私たちは引っ越す予定です。
+Je vais t'appeler ce soir.,2-01,今晩電話するね。
+Ça va aller.,2-01,なんとかなるよ。
+Je t'appellerai demain.,2-02,明日電話するよ。
+On verra.,2-02,そのうちわかるさ。
+Il fera beau demain.,2-02,明日は晴れるだろう。
+Tu seras là ?,2-02,そこにいてくれる？
+Nous arriverons vers midi.,2-02,正午ごろ着きます。
+Ce sera difficile.,2-02,それは難しいだろう。
+J'aurai vingt ans en mai.,2-02,5月で20歳になります。
+Je dois partir.,2-03,行かなきゃ。
+Tu dois te reposer.,2-03,休まなきゃだめだよ。
+Il faut réserver.,2-03,予約が必要です。
+Il ne faut pas fumer ici.,2-03,ここでたばこを吸ってはいけません。
+Vous devez être fatigué.,2-03,お疲れでしょう。
+Il faut combien de temps ?,2-03,どのくらい時間がかかりますか？
+On doit payer maintenant ?,2-03,今払わなければいけませんか？
+"Je voudrais un café, s'il vous plaît.",2-04,コーヒーをお願いします。
+Pourriez-vous répéter ?,2-04,もう一度言っていただけますか？
+Pouvez-vous parler plus lentement ?,2-04,もっとゆっくり話していただけますか？
+Je voudrais réserver une table.,2-04,テーブルを予約したいのですが。
+Vous pouvez m'aider ?,2-04,手伝っていただけますか？
+Ça vous dérange si j'ouvre la fenêtre ?,2-04,窓を開けてもかまいませんか？
+Je peux vous poser une question ?,2-04,質問してもいいですか？
+"Quand j'étais petit, j'habitais à Kyoto.",2-05,子どものころ京都に住んでいた。
+"Si tu veux, on y va.",2-05,よければ行こうよ。
+Je reste ici parce qu'il pleut.,2-05,雨が降っているのでここにいます。
+"C'est cher, mais c'est bon.",2-05,高いけどおいしい。
+"Je suis fatigué, donc je rentre.",2-05,疲れたので帰ります。
+Appelle-moi quand tu arrives.,2-05,着いたら電話して。
+"S'il pleut, je reste à la maison.",2-05,雨なら家にいます。
+Je pense que c'est vrai.,2-06,それは本当だと思う。
+Je crois qu'il a raison.,2-06,彼が正しいと思う。
+Tu sais qu'elle est malade ?,2-06,彼女が病気だって知ってる？
+Il dit qu'il est occupé.,2-06,彼は忙しいと言っている。
+J'espère que tu vas bien.,2-06,元気にしているといいな。
+Je suis sûr que ça va marcher.,2-06,きっとうまくいくよ。
+J'aime voyager.,2-07,旅行するのが好きです。
+Je préfère rester ici.,2-07,ここにいるほうがいい。
+Il commence à pleuvoir.,2-07,雨が降り始めた。
+J'ai décidé d'apprendre le français.,2-07,フランス語を学ぶことに決めた。
+Essaie de dormir.,2-07,眠るようにしてみて。
+J'ai oublié de fermer la porte.,2-07,ドアを閉め忘れた。
+Elle a fini de manger.,2-07,彼女は食べ終わった。
+Je continue à étudier.,2-07,勉強を続けます。
+Je travaille pour voyager.,2-08,旅行するために働いています。
+Il est venu pour me voir.,2-08,彼は私に会いに来た。
+C'est pour apprendre.,2-08,学ぶためです。
+J'économise pour acheter une voiture.,2-08,車を買うために貯金している。
+Je suis là pour t'aider.,2-08,君を手伝うためにここにいるんだ。
+Elle se lève tôt pour courir.,2-08,彼女は走るために早起きする。
+quelque chose à boire,2-09,何か飲むもの
+Je n'ai rien à faire.,2-09,何もすることがない。
+J'ai beaucoup de travail à faire.,2-09,やるべき仕事がたくさんある。
+Je n'ai pas le temps de manger.,2-09,食べる時間がない。
+C'est facile à comprendre.,2-09,それはわかりやすい。
+une maison à vendre,2-09,売り家
+un livre à lire,2-09,読むべき本
+Je le connais.,2-10,私は彼を知っています。
+Tu la vois ?,2-10,彼女が見える？
+Je les aime bien.,2-10,私は彼らが好きだ。
+Je lui donne un cadeau.,2-10,私は彼にプレゼントをあげる。
+Tu me montres ?,2-10,見せてくれる？
+Je vous écoute.,2-10,どうぞお話しください。
+Je leur téléphone ce soir.,2-10,今晩彼らに電話する。
+Il m'a dit la vérité.,2-10,彼は私に本当のことを言った。
+Je m'appelle Marie.,2-11,私の名前はマリーです。
+Je me lève à sept heures.,2-11,7時に起きます。
+Tu te souviens de moi ?,2-11,私のことを覚えてる？
+On se voit demain ?,2-11,明日会おうか？
+Ne t'inquiète pas.,2-11,心配しないで。
+Elle s'habille vite.,2-11,彼女は素早く服を着る。
+Je me suis trompé.,2-11,間違えました。
+Asseyez-vous.,2-11,お座りください。
+Il est plus grand que moi.,2-12,彼は私より背が高い。
+C'est moins cher.,2-12,そのほうが安い。
+Elle est aussi gentille que sa mère.,2-12,彼女は母親と同じくらい親切だ。
+Parle plus fort.,2-12,もっと大きな声で話して。
+Le train est plus rapide que le bus.,2-12,電車はバスより速い。
+J'ai plus de temps que toi.,2-12,私は君より時間がある。
+Il travaille autant que moi.,2-12,彼は私と同じくらい働く。
+C'est le plus beau jour de ma vie.,2-13,人生で一番すばらしい日だ。
+Elle est la plus jeune de la classe.,2-13,彼女はクラスで一番若い。
+C'est le meilleur restaurant de la ville.,2-13,町で一番のレストランだ。
+Ça va mieux ?,2-13,具合は良くなった？
+C'est mieux comme ça.,2-13,そのほうがいい。
+C'est meilleur avec du sucre.,2-13,砂糖を入れたほうがおいしい。
+le moins cher,2-13,一番安いもの
+Le magasin est fermé.,2-14,店は閉まっている。
+Ce livre est écrit en français.,2-14,この本はフランス語で書かれている。
+La réunion est annulée.,2-14,会議は中止になった。
+Il a été blessé.,2-14,彼はけがをした。
+Elle est aimée de tous.,2-14,彼女はみんなに愛されている。
+La maison a été construite en 1900.,2-14,その家は1900年に建てられた。
+C'est fait à la main.,2-14,手作りです。
+Je dormais quand tu as appelé.,2-15,君が電話したとき私は寝ていた。
+"Avant, je jouais au tennis.",2-15,以前はテニスをしていた。
+"Quand j'étais enfant, j'aimais lire.",2-15,子どものころ読書が好きだった。
+Il pleuvait toute la journée.,2-15,一日中雨が降っていた。
+On allait à la mer chaque été.,2-15,毎年夏は海に行っていたものだ。
+Je ne savais pas.,2-15,知らなかった。
+Qu'est-ce que tu faisais ?,2-15,何をしていたの？
+J'y vais.,2-16,（そこへ）行ってきます。
+On y va ?,2-16,行こうか？
+J'y pense.,2-16,それについて考えています。
+Tu en veux ?,2-16,（それ）いる？
+J'en ai deux.,2-16,それを2つ持っています。
+Il n'y en a plus.,2-16,もう（それは）残っていない。
+J'en viens.,2-16,そこから来たところです。
+Je ne fume jamais.,2-17,私は決してたばこを吸わない。
+Je n'ai plus faim.,2-17,もうお腹いっぱいです。
+Il ne dit rien.,2-17,彼は何も言わない。
+Je ne connais personne ici.,2-17,ここには知り合いが一人もいない。
+Ce n'est rien.,2-17,何でもないよ。
+Personne n'est venu.,2-17,誰も来なかった。
+Je ne mange que des légumes.,2-17,野菜しか食べない。
+Je viens d'arriver.,2-18,着いたばかりです。
+Il vient de partir.,2-18,彼はさっき出て行ったところだ。
+Nous venons de manger.,2-18,私たちは食べたところです。
+Elle vient de m'appeler.,2-18,彼女からちょうど電話があった。
+Le train vient de passer.,2-18,電車はたった今通り過ぎた。
+Je viens de finir.,2-18,ちょうど終わったところです。
+J'habite ici depuis trois ans.,3-01,3年前からここに住んでいる。
+J'apprends le français depuis un mois.,3-01,1か月前からフランス語を学んでいる。
+Je t'attends depuis une heure !,3-01,1時間も待ってるんだよ！
+Depuis quand tu es là ?,3-01,いつからここにいるの？
+Il pleut depuis ce matin.,3-01,今朝からずっと雨だ。
+Ça fait longtemps qu'on ne s'est pas vus.,3-01,久しぶりだね。
+Il y a deux ans que je travaille ici.,3-01,ここで働いて2年になる。
+Tu es déjà allé en France ?,3-02,フランスに行ったことある？
+Je n'ai jamais vu la mer.,3-02,海を一度も見たことがない。
+J'ai déjà mangé.,3-02,もう食べました。
+Je n'ai pas encore fini.,3-02,まだ終わっていません。
+Il est déjà parti.,3-02,彼はもう出かけた。
+Vous avez déjà essayé ?,3-02,試したことはありますか？
+Je n'ai jamais pris l'avion.,3-02,飛行機に乗ったことがない。
+Il est difficile de parler français.,3-03,フランス語を話すのは難しい。
+C'est important de dormir.,3-03,寝ることは大切だ。
+C'est facile de se perdre ici.,3-03,ここは迷いやすい。
+Il est interdit de fumer.,3-03,喫煙は禁止されている。
+C'est gentil d'être venu.,3-03,来てくれてありがとう。
+C'est dangereux de nager ici.,3-03,ここで泳ぐのは危ない。
+Il est possible de payer en ligne.,3-03,オンラインで支払えます。
+Je ne sais pas quoi dire.,3-04,何と言えばいいかわからない。
+Je ne sais pas où aller.,3-04,どこへ行けばいいかわからない。
+Tu sais comment faire ?,3-04,やり方わかる？
+Je ne sais pas quoi faire.,3-04,どうしたらいいかわからない。
+Dis-moi quoi acheter.,3-04,何を買えばいいか教えて。
+Je ne sais pas qui appeler.,3-04,誰に電話すればいいかわからない。
+Je lui ai demandé de venir.,3-05,私は彼に来るよう頼んだ。
+Dis-lui de m'appeler.,3-05,私に電話するよう彼に言って。
+Le médecin m'a dit de me reposer.,3-05,医者に休むように言われた。
+Il m'a conseillé de partir tôt.,3-05,彼は私に早く出るよう勧めた。
+Je te demande d'être patient.,3-05,どうか辛抱してほしい。
+Elle m'a permis d'utiliser son ordinateur.,3-05,彼女はパソコンを使わせてくれた。
+Il chante en travaillant.,3-06,彼は働きながら歌う。
+J'écoute de la musique en marchant.,3-06,歩きながら音楽を聞く。
+"En arrivant, appelle-moi.",3-06,着いたときに電話してね。
+On apprend en pratiquant.,3-06,練習することで身につく。
+Je l'ai vu en sortant.,3-06,外に出たとき彼を見かけた。
+les étudiants parlant japonais,3-06,日本語を話す学生たち
+un livre écrit en anglais,3-07,英語で書かれた本
+une porte fermée,3-07,閉まったドア
+les photos prises à Paris,3-07,パリで撮った写真
+un plat fait maison,3-07,自家製の料理
+une voiture garée devant la maison,3-07,家の前に止めてある車
+la langue parlée au Québec,3-07,ケベックで話されている言語
+la fille qui parle,3-08,話している女の子
+J'ai un ami qui habite à Paris.,3-08,パリに住んでいる友達がいる。
+C'est le train qui va à Lyon.,3-08,これがリヨン行きの電車だ。
+la personne qui est là-bas,3-08,あそこにいる人
+C'est moi qui paie.,3-08,私が払います。
+un film qui fait peur,3-08,怖い映画
+le livre que je lis,3-09,私が読んでいる本
+C'est la robe que j'ai achetée.,3-09,これが私の買ったワンピースだ。
+"La ville que je préfère, c'est Nice.",3-09,私が一番好きな町はニースだ。
+les gens que je connais,3-09,私の知っている人たち
+C'est ce que je pense.,3-09,それが私の考えです。
+Le plat que tu as fait est délicieux.,3-09,君が作った料理はおいしい。
+la ville où je suis né,3-10,私が生まれた町
+le jour où on s'est rencontrés,3-10,私たちが出会った日
+le restaurant où on a mangé,3-10,私たちが食べたレストラン
+le livre dont je parle,3-10,私が話している本
+C'est ce dont j'ai besoin.,3-10,それが私に必要なものだ。
+la personne dont je t'ai parlé,3-10,君に話した人
+Je ne sais pas où il habite.,3-11,彼がどこに住んでいるか知らない。
+Tu sais quand elle arrive ?,3-11,彼女がいつ着くか知ってる？
+Dis-moi ce que tu veux.,3-11,何が欲しいか言って。
+Je me demande s'il viendra.,3-11,彼は来るだろうか。
+Je ne comprends pas pourquoi il est parti.,3-11,なぜ彼が行ってしまったのかわからない。
+Savez-vous combien ça coûte ?,3-11,それがいくらかご存じですか？
+Je ne sais pas si c'est vrai.,3-11,それが本当かどうかわからない。
+Ça me fait rire.,3-12,それは笑える。
+Je fais réparer ma voiture.,3-12,車を修理してもらう。
+Laisse-moi faire.,3-12,私にやらせて。
+"Laissez-moi passer, s'il vous plaît.",3-12,通してください。
+Il m'a fait attendre.,3-12,彼は私を待たせた。
+Tu me fais peur !,3-12,びっくりさせないでよ！
+Je vais faire venir le médecin.,3-12,医者を呼ぼう。
+"Si j'étais riche, je voyagerais.",3-13,もし金持ちなら旅行するのに。
+"Si j'avais le temps, je viendrais.",3-13,時間があれば行くのに。
+"À ta place, je dirais oui.",3-13,私が君ならイエスと言う。
+Ce serait génial !,3-13,それは最高だろうね！
+Qu'est-ce que tu ferais ?,3-13,君ならどうする？
+"Si tu pouvais, tu irais où ?",3-13,もし行けるならどこに行く？
+J'aimerais parler français couramment.,3-14,フランス語をすらすら話せたらいいな。
+J'aimerais bien venir.,3-14,ぜひ行きたいなあ。
+Si seulement j'avais su !,3-14,知ってさえいたら！
+J'aurais dû partir plus tôt.,3-14,もっと早く出るべきだった。
+Tu aurais pu me le dire.,3-14,言ってくれればよかったのに。
+Je voudrais pouvoir t'aider.,3-14,君を手伝えたらいいのに。
+Il faut que je parte.,3-15,もう行かないと。
+Je veux que tu viennes.,3-15,君に来てほしい。
+Il faut que tu sois prudent.,3-15,慎重にならなきゃだめだよ。
+"Bien qu'il soit tard, je travaille.",3-15,遅いけれど、私は仕事をしている。
+Je suis content que tu sois là.,3-15,君がいてくれてうれしい。
+J'ai peur qu'il pleuve.,3-15,雨が降らないか心配だ。
+Avant que tu partes...,3-15,君が出かける前に…
